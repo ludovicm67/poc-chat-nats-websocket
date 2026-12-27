@@ -8,6 +8,6 @@
   "license": "MIT",
   "dependencies": {
     "@poc/shared": "*",
-    "ws": "^8.23.3"
+    "ws": "^8.23.4"
   }
 }
